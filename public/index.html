@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Submit Entry</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>New Submission</h1>
+    <form id="entryForm">
+      <label>
+        Name
+        <input type="text" name="name" required>
+      </label>
+      <label>
+        No. of Items
+        <input type="number" name="items" min="1" required>
+      </label>
+      <label>
+        Cost
+        <input type="number" name="cost" step="0.01" required>
+      </label>
+      <label>
+        Transport Cost
+        <input type="number" name="transport_cost" step="0.01" required>
+      </label>
+      <label>
+        Lunch Cost
+        <input type="number" name="lunch_cost" step="0.01" required>
+      </label>
+      <button type="submit">Submit</button>
+    </form>
+    <p class="notice">After submit, go to <a href="dashboard.html">Dashboard</a></p>
+  </div>
+  <script src="scripts.js"></script>
+</body>
+</html>
