@@ -53,7 +53,7 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 */
 
-const BACKEND_URL = "http://localhost:3000"; // change to deployed URL in production
+const BACKEND_URL = "https://stravensells.onrender.com"; // change to deployed URL in production
 
 // Function to post a new entry
 async function postEntry(data) {
